@@ -5,7 +5,7 @@ print("Здравствуйте, вас приветствует FitLife MVP!\n"
 WATER_RATE = 30
 ML_IN_LITER = 1000
 
-# Получение данных от пользователя и обработка ошибки ValueError через try-except.
+# Получение данных от пользователя и обработка ошибки ValueError.
 try:
     user_name = input("Введите ваше имя: ")
     user_age = int(input("Введите ваш полный возраст: "))
